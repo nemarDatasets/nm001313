@@ -1,0 +1,115 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Pierre Corvilain": {
+      "orcid": "0000-0002-9482-9981",
+      "affiliations": [
+        {
+          "name": "Université Libre de Bruxelles",
+          "identifier": "https://ror.org/01r9htc13",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Vincent Wens": {
+      "orcid": "0000-0003-1746-439X",
+      "affiliations": [
+        {
+          "name": "Université Libre de Bruxelles",
+          "identifier": "https://ror.org/01r9htc13",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Mathieu Bourguignon": {
+      "orcid": "0000-0003-1694-5087",
+      "affiliations": [
+        {
+          "name": "Université Libre de Bruxelles",
+          "identifier": "https://ror.org/01r9htc13",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Chiara Capparini": {
+      "orcid": "0000-0003-3551-9446"
+    },
+    "Laureline Fourdin": {},
+    "Maxime Ferez": {
+      "orcid": "0000-0002-8505-2162"
+    },
+    "Odile Feys": {
+      "orcid": "0000-0001-5014-4094"
+    },
+    "Xavier De Tiege": {},
+    "Julie Bertels": {
+      "orcid": "0000-0002-0859-825X"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.10213856",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1162/imag_a_00489",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001313",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001313",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Magnetoencephalography recordings on newborns with auditory stimulations",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "meg"
+  ],
+  "resource_type_specific": "MEG Dataset",
+  "sizes": [
+    "8.45 GB (50 files)"
+  ],
+  "formats": [
+    ".fif",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "This dataset contains optically pumped magnetometer magnetoencephalography (OPM-MEG) recordings from 14 healthy 1-month-old neonates (29-36 days old) during auditory stimulation. Recordings were made in a magnetically shielded room with active field nulling and cover pure-tone evoked and periodic oddball paradigms. The data are provided as raw sensor-space BIDS-MEG files with stimulus onset events.",
+  "methods_description": "Wearable biaxial/triaxial QuSpin Gen-2/Gen-3 rubidium OPM sensors recorded at 1200 Hz inside a Compact MuRoom with Cerca MuCoils active field nulling. Auditory stimuli were presented in pure-tone evoked and periodic oddball (3 Hz / 0.75 Hz) paradigms, with onsets taken from National Instruments DAQ audio triggers. 48 raw runs were converted to BIDS .fif format.",
+  "keywords": [
+    {
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+    },
+    {
+      "term": "optically pumped magnetometers"
+    },
+    {
+      "term": "newborn"
+    },
+    {
+      "term": "auditory stimulation"
+    },
+    {
+      "term": "oddball paradigm"
+    },
+    {
+      "term": "OPM-MEG"
+    }
+  ],
+  "source_hash": "3dd5b8a1ad62af9eec0a16a81c26080a1f066dfd64e9d6f6b89aaf765bd1a269"
+}
