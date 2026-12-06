@@ -1,0 +1,8 @@
+{
+  "age_group": {
+    "Description": "Healthy full-term neonates aged 29-36 days (mean 32.6 days; per-subject exact day/sex not tabulated in Zenodo deposit)"
+  },
+  "sex": {
+    "Description": "Participant biological sex (cohort comprises 7 females and 7 males in aggregate)"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "Name": "Magnetoencephalography recordings on newborns with auditory stimulations",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Pierre Corvilain",
+    "Vincent Wens",
+    "Mathieu Bourguignon",
+    "Chiara Capparini",
+    "Laureline Fourdin",
+    "Maxime Ferez",
+    "Odile Feys",
+    "Xavier De Tiege",
+    "Julie Bertels"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "The parents gave informed consent prior to testing and received monetary compensation for their participation. The CUB Hopital Erasme Ethics Committee approved the experimental protocol (P2021/141/B406202100081). The methods were carried out in accordance with the approved guidelines and regulations."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1162/imag_a_00489"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/10213856",
+      "DOI": "10.5281/zenodo.10213856"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

@@ -1,0 +1,32 @@
+{
+  "onset": {
+    "Description": "Pure-tone auditory stimulus onset from National Instruments DAQ audio channel",
+    "Units": "s",
+    "LongName": "Event onset"
+  },
+  "duration": {
+    "Description": "Pure-tone duration (100 ms including 15 ms fade-in/out)",
+    "Units": "s",
+    "LongName": "Event duration"
+  },
+  "sample": {
+    "Description": "Zero-indexed sample index at 1200 Hz",
+    "LongName": "Event sample"
+  },
+  "value": {
+    "Description": "MNE-BIDS integer event code",
+    "LongName": "Event marker value",
+    "Levels": {
+      "1": "not documented upstream",
+      "2": "standard_tone"
+    }
+  },
+  "trial_type": {
+    "Description": "Auditory pure-tone stimulus class",
+    "Levels": {
+      "standard_tone": "Standard pure tone presentation (500 Hz in AAAA/AAAB; 750 Hz in BBBB/BBBA)",
+      "oddball_tone": "Periodic every-fourth oddball tone presentation at 0.75 Hz (750 Hz in AAAB; 500 Hz in BBBA)"
+    },
+    "LongName": "Event category"
+  }
+}

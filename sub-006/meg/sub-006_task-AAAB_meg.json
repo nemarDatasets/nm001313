@@ -1,0 +1,29 @@
+{
+  "TaskName": "Newborn Auditory Stimulation (AAAB)",
+  "Manufacturer": "QuSpin",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 1200.0,
+  "SoftwareFilters": {
+    "SpatialCompensation": {
+      "GradientOrder": 0
+    }
+  },
+  "RecordingDuration": 326.66583333333335,
+  "RecordingType": "continuous",
+  "DewarPosition": "n/a",
+  "DigitizedLandmarks": false,
+  "DigitizedHeadPoints": false,
+  "MEGChannelCount": 74,
+  "MEGREFChannelCount": 0,
+  "ContinuousHeadLocalization": false,
+  "HeadCoilFrequency": [],
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Fast periodic auditory oddball frequency-tagging paradigm (3 Hz base rate, 0.75 Hz oddball: three 500 Hz standard tones followed by one 750 Hz oddball tone)",
+  "ManufacturersModelName": "QZFM Gen-2 / Gen-3",
+  "InstitutionName": "CUB Hopital Erasme, Universite libre de Bruxelles (ULB), Brussels, Belgium"
+}

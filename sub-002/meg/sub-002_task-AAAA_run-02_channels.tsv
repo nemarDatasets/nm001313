@@ -1,0 +1,26 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+C2_2z	MEGMAG	T	0.0	600.0	QuSpin QZFM Gen2/Gen3 rubidium OPM sensor 2z (radial axis) at cap slot C2	1200.0	good	n/a
+AF2_3z	MEGMAG	T	0.0	600.0	QuSpin QZFM Gen2/Gen3 rubidium OPM sensor 3z (radial axis) at cap slot AF2	1200.0	good	n/a
+F2_4z	MEGMAG	T	0.0	600.0	QuSpin QZFM Gen2/Gen3 rubidium OPM sensor 4z (radial axis) at cap slot F2	1200.0	good	n/a
+CP4_6z	MEGMAG	T	0.0	600.0	QuSpin QZFM Gen2/Gen3 rubidium OPM sensor 6z (radial axis) at cap slot CP4	1200.0	good	n/a
+F4_7z	MEGMAG	T	0.0	600.0	QuSpin QZFM Gen2/Gen3 rubidium OPM sensor 7z (radial axis) at cap slot F4	1200.0	good	n/a
+C4_8z	MEGMAG	T	0.0	600.0	QuSpin QZFM Gen2/Gen3 rubidium OPM sensor 8z (radial axis) at cap slot C4	1200.0	good	n/a
+FT10_10z	MEGMAG	T	0.0	600.0	QuSpin QZFM Gen2/Gen3 rubidium OPM sensor 10z (radial axis) at cap slot FT10	1200.0	good	n/a
+F6_11z	MEGMAG	T	0.0	600.0	QuSpin QZFM Gen2/Gen3 rubidium OPM sensor 11z (radial axis) at cap slot F6	1200.0	good	n/a
+FT8_12z	MEGMAG	T	0.0	600.0	QuSpin QZFM Gen2/Gen3 rubidium OPM sensor 12z (radial axis) at cap slot FT8	1200.0	good	n/a
+T6_13z	MEGMAG	T	0.0	600.0	QuSpin QZFM Gen2/Gen3 rubidium OPM sensor 13z (radial axis) at cap slot T6	1200.0	good	n/a
+TP10_14z	MEGMAG	T	0.0	600.0	QuSpin QZFM Gen2/Gen3 rubidium OPM sensor 14z (radial axis) at cap slot TP10	1200.0	good	n/a
+TP6_15z	MEGMAG	T	0.0	600.0	QuSpin QZFM Gen2/Gen3 rubidium OPM sensor 15z (radial axis) at cap slot TP6	1200.0	good	n/a
+TP8_16z	MEGMAG	T	0.0	600.0	QuSpin QZFM Gen2/Gen3 rubidium OPM sensor 16z (radial axis) at cap slot TP8	1200.0	good	n/a
+C3_17z	MEGMAG	T	0.0	600.0	QuSpin QZFM Gen2/Gen3 rubidium OPM sensor 17z (radial axis) at cap slot C3	1200.0	good	n/a
+CP3_18z	MEGMAG	T	0.0	600.0	QuSpin QZFM Gen2/Gen3 rubidium OPM sensor 18z (radial axis) at cap slot CP3	1200.0	good	n/a
+TP5_19z	MEGMAG	T	0.0	600.0	QuSpin QZFM Gen2/Gen3 rubidium OPM sensor 19z (radial axis) at cap slot TP5	1200.0	good	n/a
+F1_21z	MEGMAG	T	0.0	600.0	QuSpin QZFM Gen2/Gen3 rubidium OPM sensor 21z (radial axis) at cap slot F1	1200.0	good	n/a
+F3_22z	MEGMAG	T	0.0	600.0	QuSpin QZFM Gen2/Gen3 rubidium OPM sensor 22z (radial axis) at cap slot F3	1200.0	good	n/a
+C1_23z	MEGMAG	T	0.0	600.0	QuSpin QZFM Gen2/Gen3 rubidium OPM sensor 23z (radial axis) at cap slot C1	1200.0	good	n/a
+F5_24z	MEGMAG	T	0.0	600.0	QuSpin QZFM Gen2/Gen3 rubidium OPM sensor 24z (radial axis) at cap slot F5	1200.0	good	n/a
+TP7_25z	MEGMAG	T	0.0	600.0	QuSpin QZFM Gen2/Gen3 rubidium OPM sensor 25z (radial axis) at cap slot TP7	1200.0	good	n/a
+TP9_27z	MEGMAG	T	0.0	600.0	QuSpin QZFM Gen2/Gen3 rubidium OPM sensor 27z (radial axis) at cap slot TP9	1200.0	good	n/a
+FT9_28z	MEGMAG	T	0.0	600.0	QuSpin QZFM Gen2/Gen3 rubidium OPM sensor 28z (radial axis) at cap slot FT9	1200.0	good	n/a
+T5_29z	MEGMAG	T	0.0	600.0	QuSpin QZFM Gen2/Gen3 rubidium OPM sensor 29z (radial axis) at cap slot T5	1200.0	good	n/a
+FT7_30z	MEGMAG	T	0.0	600.0	QuSpin QZFM Gen2/Gen3 rubidium OPM sensor 30z (radial axis) at cap slot FT7	1200.0	good	n/a
