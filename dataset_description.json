@@ -21,7 +21,7 @@
     }
   ],
   "License": "CC-BY-4.0",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "EthicsApprovals": [
     "The parents gave informed consent prior to testing and received monetary compensation for their participation. The CUB Hopital Erasme Ethics Committee approved the experimental protocol (P2021/141/B406202100081). The methods were carried out in accordance with the approved guidelines and regulations."
   ],
@@ -31,7 +31,8 @@
   "SourceDatasets": [
     {
       "URL": "https://zenodo.org/records/10213856",
-      "DOI": "10.5281/zenodo.10213856"
+      "DOI": "10.5281/zenodo.10213856",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
