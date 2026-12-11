@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Magnetoencephalography recordings on newborns with auditory stimulations",
-  "description": "This dataset contains optically pumped magnetometer magnetoencephalography (OPM-MEG) recordings from 14 healthy 1-month-old neonates during auditory stimulation. Recordings were acquired in a magnetically shielded room with active field nulling and cover pure-tone evoked responses and periodic oddball paradigms. It comprises 48 raw runs converted to BIDS-MEG, supporting research on wearable MEG in early human life.",
-  "methods_description": "Wearable biaxial/triaxial QuSpin Gen-2/Gen-3 rubidium OPM sensors were sampled at 1200 Hz inside a Compact MuRoom with Cerca MuCoils active field nulling. Auditory stimuli were pure-tone evoked paradigms (AAAA/BBBB) and 3 Hz / 0.75 Hz periodic oddball paradigms (AAAB/BBBA), with stimulus onsets recorded by a National Instruments DAQ. Signals were scaled from nanoTesla to Tesla and converted to BIDS .fif files.",
+  "description": "Optically pumped magnetometer magnetoencephalography (OPM-MEG) recordings from 14 healthy 1-month-old neonates (29-36 days old) during auditory stimulation. The paradigms include pure-tone evoked responses and periodic oddball sequences at 3 Hz and 0.75 Hz. The dataset contains 48 raw runs converted to BIDS-MEG, and it supports research on wearable MEG in early human life.",
+  "methods_description": "Recordings used wearable biaxial/triaxial QuSpin Gen-2/Gen-3 rubidium OPM sensors sampled at 1200 Hz inside a Compact MuRoom with Cerca MuCoils active field nulling. Auditory stimulus onsets were captured from a National Instruments DAQ and encoded in the events files. Tasks were pure-tone evoked (AAAA/BBBB) and periodic oddball (AAAB/BBBA) paradigms.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -59,7 +59,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
     },
     {
-      "term": "optically pumped magnetometer"
+      "term": "optically pumped magnetometers"
     },
     {
       "term": "newborn"
@@ -71,7 +71,7 @@
       "term": "oddball paradigm"
     },
     {
-      "term": "MEG"
+      "term": "OPM-MEG"
     }
   ],
   "related_identifiers": [
@@ -109,7 +109,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "c4498a44e550fecbc2ea579f857f4a7d1bcc50d4be9989ef152f2cb0f31c8127"
+  "source_hash": "92c089ce06566064209a518bb1a5a519d04acc31c18a3abb2ecf40ec456560eb"
 }
